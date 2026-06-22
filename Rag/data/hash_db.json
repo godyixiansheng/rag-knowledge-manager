@@ -1,0 +1,16 @@
+{
+  "f4d75f3b7d666ceaf292a8bb95c529a8": {
+    "doc_id": "f4d75f3b7d666ceaf292a8bb95c529a8",
+    "file_path": "D:\\work\\Rag\\data\\documents\\0.系分考试介绍-第二版.pdf",
+    "file_hash": "5f68e2ba40a2eadb1c1b2110746220c2506923e529ef3896f325f55ca4ccecba",
+    "modified_time": 1782117265.4916523,
+    "indexed_at": "2026-06-22T16:34:25.501705"
+  },
+  "62bf08c62e92aa968d64c2027300ef6c": {
+    "doc_id": "62bf08c62e92aa968d64c2027300ef6c",
+    "file_path": "D:\\work\\Rag\\data\\documents\\1.计算机系统.pdf",
+    "file_hash": "25ab11745684ce9918860e56338ef21fa350ed582515b1966c49f8d867076eb1",
+    "modified_time": 1782117296.9795432,
+    "indexed_at": "2026-06-22T16:34:56.997676"
+  }
+}
